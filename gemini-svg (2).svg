@@ -1,0 +1,22 @@
+<svg width="600" height="150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="150" fill="none"/>
+  
+  <defs>
+    <clipPath id="typing_clip">
+      <rect x="0" y="0" width="0" height="150">
+        <animate attributeName="width" values="0; 600; 600" dur="8s" repeatCount="indefinite" begin="0s" />
+      </rect>
+    </clipPath>
+  </defs>
+  
+  <text x="10" y="40" font-family="monospace" font-size="20" fill="#c9d1d9">kahraman@devos:~$ ./run_portfolio.sh</text>
+  
+  <g clip-path="url(#typing_clip)">
+    <text x="10" y="80" font-family="monospace" font-size="20" fill="#d2a8ff">Initializing Kahraman's Portfolio...</text>
+    <text x="10" y="110" font-family="monospace" font-size="20" fill="#3fb950">[OK] C#, .NET, Python, React Loaded</text>
+  </g>
+  
+  <rect x="585" y="120" width="10" height="2" fill="#c9d1d9">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>
