@@ -1,0 +1,49 @@
+<svg width="760" height="180" viewBox="0 0 760 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="180" rx="12" fill="#0d1117"/>
+
+  <!-- animated gradient border -->
+  <rect x="2" y="2" width="756" height="176" rx="10" fill="none" stroke="url(#grad)" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff">
+        <animate attributeName="stop-color" values="#58a6ff;#bc8cff;#3fb950;#58a6ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#bc8cff">
+        <animate attributeName="stop-color" values="#bc8cff;#3fb950;#58a6ff;#bc8cff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <!-- floating dots -->
+  <circle cx="60" cy="90" r="4" fill="#58a6ff">
+    <animate attributeName="cy" values="90;70;90" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="90" cy="110" r="3" fill="#3fb950">
+    <animate attributeName="cy" values="110;130;110" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="35" cy="60" r="2.5" fill="#bc8cff">
+    <animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- main text with typing effect -->
+  <text x="140" y="80" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="30" font-weight="700" fill="#c9d1d9">
+    Hello, I'm building
+    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
+  </text>
+  <text x="140" y="120" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="22" font-weight="500" fill="#58a6ff">
+    Cool Things on GitHub 🚀
+    <animate attributeName="opacity" values="0;0;1" dur="2.5s" fill="freeze"/>
+  </text>
+
+  <!-- pulsing GitHub-style dot indicator -->
+  <circle cx="700" cy="40" r="8" fill="#3fb950">
+    <animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
