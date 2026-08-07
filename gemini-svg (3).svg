@@ -1,0 +1,50 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Görülebilir Terminal Penceresi (Kırpma Alanı) -->
+    <clipPath id="scrolling_area">
+      <rect x="20" y="60" width="760" height="320"/>
+    </clipPath>
+  </defs>
+
+  <!-- Arka Plan ve Terminal Penceresi Çerçevesi -->
+  <rect x="0" y="0" width="800" height="400" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="798" height="30" rx="9" fill="#161b22" stroke="none"/>
+  <circle cx="20" cy="15" r="5" fill="#ff5f56"/>
+  <circle cx="40" cy="15" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="15" r="5" fill="#27c93f"/>
+  <text x="90" y="20" font-family="'Courier New', monospace" font-size="14" fill="#c9d1d9">kahraman@devos ~ $ ./profile.sh --live</text>
+  <line x1="0" y1="30" x2="800" y2="30" stroke="#30363d"/>
+
+  <!-- Kayan Text Grubu -->
+  <g clip-path="url(#scrolling_area)">
+    <text font-family="'Courier New', monospace" font-size="12" fill="#c9d1d9">
+      <!-- Hareket Animasyonu: from='Y-konumu (baslangic)' to='Y-konumu (bitis)'. `from`u büyük veriyoruz ki asagıdan baslasın -->
+      <animateTransform attributeName="transform" type="translate" from="20, 600" to="20, 60" dur="8s" repeatCount="indefinite" />
+      <tspan x="0" dy="0">╭──────────────────────────────────────────────────────────────────────────────────────────────────────╮</tspan>
+      <tspan x="0" dy="1.2em">│ ● ● ●  kahraman@devos ~ $ ./profile.sh --live                                                        │</tspan>
+      <tspan x="0" dy="1.2em">├──────────────────────────────────────────────────────────────────────────────────────────────────────┤</tspan>
+      <tspan x="0" dy="1.2em">│                                                                                                      │</tspan>
+      <tspan x="0" dy="1.2em">│  VISUAL.MAP                                    SYSTEM.INFO                                           │</tspan>
+      <tspan x="0" dy="1.2em">│                                                kahraman@devos -------------------------------------- │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::::::::::::::::::::::::              . Subject: ........ Kahraman Efe Erden                │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::::::::::       ::::::::::              . Role: ........... Full-Stack &amp; .NET Developer       │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::::             :::::::              . Origin: ......... Türkiye                           │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::                 :::::              . Education: ...... Balıkesir University, CE          │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::::       :::::       ::::              . Status: ......... Building • Learning • Shipping    │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::       :::::::      ::::                                                                    │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::        ::::::::      :::              . Core Lang: ...... C#, Python, HTML, CSS, JavaScript │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::        ::::::::      :::      *       . Frameworks: ..... .NET, React                       │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::        ::::::::      :::     ***      . Core Database: .. MongoDB, SQL, SQLite              │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::        ::::::::      :::    *****                                                           │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::        ::::::::      :::     ***      - Contact ------------------------------------------- │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::       :::::::      ::::      *       . Grid Mail: ...... erden530@gmail.com                │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::::       :::::       ::::              . Grid LinkedIn: .. /in/kahraman-efe-erden-677387378  │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::                 :::::              . Grid Github: .... (https://github.com/kahraman-efe) │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::::             :::::::                                                                    │</tspan>
+      <tspan x="0" dy="1.2em">│  :::::::::::::::       ::::::::::              - Live Stats ---------------------------------------- │</tspan>
+      <tspan x="0" dy="1.2em">│  ::::::::::::::::::::::::::::::::              █ See live GitHub stats badges below in README ↓      │</tspan>
+      <tspan x="0" dy="1.2em">│                                                                                                      │</tspan>
+      <tspan x="0" dy="1.2em">╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯</tspan>
+    </text>
+  </g>
+</svg>
