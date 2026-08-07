@@ -1,11 +1,11 @@
-
+<!-- Bu bölüm, GitHub teman (dark/light) değiştiğinde otomatik olarak doğru terminal animasyonunu gösterir -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_terminal.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_terminal.svg">
-  <img alt="Kahraman Efe Terminal Animasyonu" src="light_terminal.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="gemini-svg (1).svg">
+  <source media="(prefers-color-scheme: light)" srcset="gemini-svg (2).svg">
+  <img alt="Kahraman Efe Terminal Animasyonu" src="gemini-svg (2).svg">
 </picture>
 
-
+<!-- Bu bölüm ise terminal tablosunu gösterir. Kod bloklarının içindeki ters tırnak ``` işaretlerini silmemeye dikkat et -->
 ```text
 ╭──────────────────────────────────────────────────────────────────────────────────────────────────────╮
 │ ● ● ●  kahraman@devos ~ $ ./profile.sh --live                                                        │
