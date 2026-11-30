@@ -85,8 +85,8 @@ public class KahramanEfe
   <a href="https://github.com/kahraman-efe/araba-galerisi">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=araba-galerisi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
   </a>
-  <a href="https://github.com/kahraman-efe/ucus-bilet-takip-sistemi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=ucus-bilet-takip-sistemi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
+  <a href="https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=ucus-bilet-takip-sistemi1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
   </a>
   <a href="https://github.com/kahraman-efe/pythonprojesunum">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=pythonprojesunum&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
@@ -97,7 +97,7 @@ public class KahramanEfe
 |:--|:--|:--|:--:|
 | 📸 **[efeninanilari](https://github.com/kahraman-efe/efeninanilari)** | Eski fotoğrafları yedeklemek için full-stack galeri | React · Supabase | [🌐 Canlı](https://efeninanilari.vercel.app) |
 | 🚗 **[araba-galerisi](https://github.com/kahraman-efe/araba-galerisi)** | Wikimedia Commons API ile araba fotoğraf galerisi | Python · Flask · Docker · K8s · Terraform · CI/CD | — |
-| ✈️ **[ucus-bilet-takip-sistemi](https://github.com/kahraman-efe/ucus-bilet-takip-sistemi)** | Admin panelli uçuş bilet takip sistemi | C# · .NET | — |
+| ✈️ **[ucus-bilet-takip-sistemi1](https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1)** | Admin panelli uçuş bilet takip sistemi | C# · .NET | — |
 | 🥗 **[pythonprojesunum](https://github.com/kahraman-efe/pythonprojesunum)** | Beslenme & kalori takip uygulaması | Python · PyQt5 | — |
 | 💼 **[web-uygulama-portfolyo](https://github.com/kahraman-efe/web-uygulama-portfolyo-tarz-)** | Kendimi tanıttığım portfolyo uygulaması | ASP.NET Core | — |
 | 🃏 **[unity-2d](https://github.com/kahraman-efe/unity-2d)** | 2D Blackjack oyunu | Unity · C# | — |
