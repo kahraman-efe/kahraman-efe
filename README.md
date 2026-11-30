@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/kahraman-efe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Merhaba!+Ben+Kahraman+Efe+%F0%9F%91%8B;2.+s%C4%B1n%C4%B1f+Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisi+%F0%9F%8E%93;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+Unity+%F0%9F%9A%80;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%98%81%EF%B8%8F;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+%C3%BCretiyorum+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Merhaba!+Ben+Kahraman+Efe+%F0%9F%91%8B;2.+s%C4%B1n%C4%B1f+Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisi+%F0%9F%8E%93;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+Unity+%F0%9F%9A%80;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%98%81%EF%B8%8F;Siber+g%C3%BCvenlik+yolculu%C4%9Fum+ba%C5%9Flad%C4%B1+%F0%9F%9B%A1%EF%B8%8F;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+%C3%BCretiyorum+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -26,8 +26,9 @@ public class KahramanEfe
 {
     public string Konum      => "İstanbul, Türkiye 🇹🇷";
     public string Okul       => "Bilgisayar Mühendisliği — 2. sınıf 🎓";
-    public string[] Odak     => new[] { "Web", "Masaüstü", "Oyun", "DevOps" };
+    public string[] Odak     => new[] { "Web", "Masaüstü", "Oyun", "DevOps", "Siber Güvenlik" };
     public string[] Diller   => new[] { "C#", "Python", "JavaScript", "HTML/CSS" };
+    public string Kurs       => "Belediye Siber Güvenlik Kursu 🛡️";
     public string Şuan       => "Bulut & konteyner teknolojileri öğreniyorum ☁️";
     public string Hedef      => "Uçtan uca ürünler geliştiren bir yazılımcı olmak 🚀";
 }
@@ -35,6 +36,7 @@ public class KahramanEfe
 
 - 🔭 Web, masaüstü ve oyun projeleri geliştiriyorum
 - 🌱 Şu an **Docker, Kubernetes, Terraform ve CI/CD** üzerine çalışıyorum
+- 🛡️ **Siber güvenliğe** sıfırdan başladım: belediyenin siber güvenlik kursuna katılıyorum, **Kali Linux** ve terminal komutlarını öğreniyorum
 - 🎮 Boş zamanlarımda **Unity** ile oyun geliştiriyorum
 - ⚡ Fikirleri hızlıca çalışan projelere dönüştürmeyi seviyorum
 
@@ -57,6 +59,14 @@ public class KahramanEfe
 <p align="center"><b>DevOps & Bulut</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,vercel&theme=dark" />
+</p>
+
+<p align="center"><b>Siber Güvenlik</b> <sub>(öğreniyorum 🌱)</sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" /><br/><br/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terminal-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Siber%20G%C3%BCvenlik%20Kursu-Devam%20Ediyor-C026D3?style=for-the-badge&logo=hackthebox&logoColor=white" />
 </p>
 
 <p align="center"><b>Araçlar</b></p>
