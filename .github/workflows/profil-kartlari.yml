@@ -1,0 +1,23 @@
+# Profil README'deki istatistik kartlarını her gün yeniden üretir.
+# Kartlar bu repoya kaydedildiği için dış servis bozulsa bile profil çalışır.
+name: Profil Kartları
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kartlar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          UTC_OFFSET: 3

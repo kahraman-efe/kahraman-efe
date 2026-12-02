@@ -13,18 +13,20 @@
   <img src="https://komarev.com/ghpvc/?username=kahraman-efe&label=Profil%20G%C3%B6r%C3%BCnt%C3%BCleme&color=7F00FF&style=for-the-badge" alt="profile views"/>
   <img src="https://img.shields.io/github/followers/kahraman-efe?label=Takip%C3%A7i&style=for-the-badge&color=C026D3&logo=github" alt="followers"/>
   <img src="https://img.shields.io/badge/Konum-%C4%B0stanbul-00D4FF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location"/>
+  <a href="https://www.kahramanefe.com.tr"><img src="https://img.shields.io/badge/Web-kahramanefe.com.tr-7F00FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="web sitesi"/></a>
 </p>
 
 ---
 
 ## 👨‍💻 Hakkımda
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=kahraman-efe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3&text_color=c9d1d9&rank_icon=github&locale=tr" width="400" alt="GitHub stats"/>
+<img align="right" src="./profile-summary-card-output/tokyonight/3-stats.svg" width="400" alt="GitHub istatistikleri"/>
 
 ~~~csharp
 public class KahramanEfe
 {
     public string Konum      => "İstanbul, Türkiye 🇹🇷";
+    public string Web        => "kahramanefe.com.tr 🌐";
     public string Okul       => "Bilgisayar Mühendisliği — 2. sınıf 🎓";
     public string[] Odak     => new[] { "Web", "Masaüstü", "Oyun", "DevOps", "Siber Güvenlik" };
     public string[] Diller   => new[] { "C#", "Python", "JavaScript", "HTML/CSS" };
@@ -79,30 +81,34 @@ public class KahramanEfe
 ## 🚀 Öne Çıkan Projeler
 
 <p align="center">
+  <a href="https://www.kahramanefe.com.tr">
+    <img src="https://opengraph.githubassets.com/1/kahraman-efe/projem1" width="400" alt="projem1" />
+  </a>
   <a href="https://github.com/kahraman-efe/efeninanilari">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=efeninanilari&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
+    <img src="https://opengraph.githubassets.com/1/kahraman-efe/efeninanilari" width="400" alt="efeninanilari" />
   </a>
   <a href="https://github.com/kahraman-efe/araba-galerisi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=araba-galerisi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
+    <img src="https://opengraph.githubassets.com/1/kahraman-efe/araba-galerisi" width="400" alt="araba-galerisi" />
   </a>
   <a href="https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=ucus-bilet-takip-sistemi1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
+    <img src="https://opengraph.githubassets.com/1/kahraman-efe/ucus-bilet-takip-sistemi1" width="400" alt="ucus-bilet-takip-sistemi1" />
   </a>
   <a href="https://github.com/kahraman-efe/pythonprojesunum">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kahraman-efe&repo=pythonprojesunum&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=C026D3" />
+    <img src="https://opengraph.githubassets.com/1/kahraman-efe/pythonprojesunum" width="400" alt="pythonprojesunum" />
   </a>
 </p>
 
 | Proje | Açıklama | Teknolojiler | Demo |
 |:--|:--|:--|:--:|
-| 📸 **[efeninanilari](https://github.com/kahraman-efe/efeninanilari)** | Eski fotoğrafları yedeklemek için full-stack galeri | React · Supabase | [🌐 Canlı](https://efeninanilari.vercel.app) |
+| 🌐 **[projem1](https://github.com/kahraman-efe/projem1)** | Ana sitem: admin panelli kişisel portfolyo | ASP.NET Core MVC · PostgreSQL · Docker | [🌐 Canlı](https://www.kahramanefe.com.tr) |
+| 📸 **[efeninanilari](https://github.com/kahraman-efe/efeninanilari)** | Fotoğraf ve video anılarım için full-stack galeri, RLS ile korunan admin paneli | React · Supabase | [🌐 Canlı](https://efeninanilari.vercel.app) |
+| 🥗 **[pythonprojesunum](https://github.com/kahraman-efe/pythonprojesunum)** | Beslenme & kalori takip uygulaması, hash'lenmiş şifreler, otomatik Windows sürümü | Python · PyQt5 · SQLite | [📥 İndir](https://kahraman-efe.github.io/pythonprojesunum/) |
 | 🚗 **[araba-galerisi](https://github.com/kahraman-efe/araba-galerisi)** | Wikimedia Commons API ile araba fotoğraf galerisi | Python · Flask · Docker · K8s · Terraform · CI/CD | — |
-| ✈️ **[ucus-bilet-takip-sistemi1](https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1)** | Admin panelli uçuş bilet takip sistemi | C# · .NET | — |
-| 🥗 **[pythonprojesunum](https://github.com/kahraman-efe/pythonprojesunum)** | Beslenme & kalori takip uygulaması | Python · PyQt5 | — |
-| 💼 **[web-uygulama-portfolyo](https://github.com/kahraman-efe/web-uygulama-portfolyo-tarz-)** | Kendimi tanıttığım portfolyo uygulaması | ASP.NET Core | — |
+| ✈️ **[ucus-bilet-takip-sistemi1](https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1)** | Uçuş bilet takip sistemi, şifreli admin girişi ve CSRF koruması | C# · ASP.NET Core · MongoDB | — |
+| 🧠 **[cahilliginle-yuzles](https://github.com/kahraman-efe/cahilliginle-yuzles)** | Kategorili bilgi yarışması mobil uygulaması, rozet ve istatistikler | Flutter · Firebase | — |
+| 🛠️ **[aytaszemin-bakim](https://github.com/kahraman-efe/aytaszemin-bakim)** | Bir mühendislik firmasının web sitesi için bakım, hız ve SEO çalışmaları | WordPress · SEO | [🌐 Site](https://www.aytaszemin.com) |
 | 🃏 **[unity-2d](https://github.com/kahraman-efe/unity-2d)** | 2D Blackjack oyunu | Unity · C# | — |
 | 💣 **[2-kisilik-mayin-tarlasi](https://github.com/kahraman-efe/2-kisilik-mayin-tarlasi-konsol-uyg)** | İki kişilik konsol mayın tarlası | C# | — |
-| 🌐 **[sitem1](https://github.com/kahraman-efe/sitem1)** | Kişisel web sitem | HTML · CSS | [🌐 Canlı](https://sitem1-omega.vercel.app) |
 
 ---
 
@@ -110,7 +116,7 @@ public class KahramanEfe
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kahraman-efe&theme=tokyonight&hide_border=true&background=0D1117&ring=C026D3&fire=00D4FF&currStreakLabel=00D4FF&locale=tr" height="170" alt="streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kahraman-efe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&langs_count=8&locale=tr" height="170" alt="top langs"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="170" alt="Dillere göre repolar"/>
 </p>
 
 ---
@@ -119,7 +125,7 @@ public class KahramanEfe
 
 <p align="center">
   <a href="https://github.com/kahraman-efe"><img src="https://img.shields.io/badge/GitHub-kahraman--efe-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://sitem1-omega.vercel.app"><img src="https://img.shields.io/badge/Web%20Sitem-Ziyaret%20Et-7F00FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.kahramanefe.com.tr"><img src="https://img.shields.io/badge/kahramanefe.com.tr-Ziyaret%20Et-7F00FF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
 <p align="center">
