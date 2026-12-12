@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/kahraman-efe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Merhaba!+Ben+Kahraman+Efe+%F0%9F%91%8B;2.+s%C4%B1n%C4%B1f+Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisi+%F0%9F%8E%93;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+Unity+%F0%9F%9A%80;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%98%81%EF%B8%8F;Siber+g%C3%BCvenlik+yolculu%C4%9Fum+ba%C5%9Flad%C4%B1+%F0%9F%9B%A1%EF%B8%8F;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+%C3%BCretiyorum+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Merhaba!+Ben+Kahraman+Efe+%F0%9F%91%8B;3.+s%C4%B1n%C4%B1f+Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisi+%F0%9F%8E%93;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+Unity+%F0%9F%9A%80;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%98%81%EF%B8%8F;Siber+g%C3%BCvenlik+yolculu%C4%9Fum+ba%C5%9Flad%C4%B1+%F0%9F%9B%A1%EF%B8%8F;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+%C3%BCretiyorum+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,7 +27,7 @@ public class KahramanEfe
 {
     public string Konum      => "İstanbul, Türkiye 🇹🇷";
     public string Web        => "kahramanefe.com.tr 🌐";
-    public string Okul       => "Bilgisayar Mühendisliği — 2. sınıf 🎓";
+    public string Okul       => "Bilgisayar Mühendisliği — 3. sınıf 🎓";
     public string[] Odak     => new[] { "Web", "Masaüstü", "Oyun", "DevOps", "Siber Güvenlik" };
     public string[] Diller   => new[] { "C#", "Python", "JavaScript", "HTML/CSS" };
     public string Kurs       => "Belediye Siber Güvenlik Kursu 🛡️";
@@ -75,40 +75,6 @@ public class KahramanEfe
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
 </p>
-
----
-
-## 🚀 Öne Çıkan Projeler
-
-<p align="center">
-  <a href="https://www.kahramanefe.com.tr">
-    <img src="https://opengraph.githubassets.com/1/kahraman-efe/projem1" width="400" alt="projem1" />
-  </a>
-  <a href="https://github.com/kahraman-efe/efeninanilari">
-    <img src="https://opengraph.githubassets.com/1/kahraman-efe/efeninanilari" width="400" alt="efeninanilari" />
-  </a>
-  <a href="https://github.com/kahraman-efe/araba-galerisi">
-    <img src="https://opengraph.githubassets.com/1/kahraman-efe/araba-galerisi" width="400" alt="araba-galerisi" />
-  </a>
-  <a href="https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1">
-    <img src="https://opengraph.githubassets.com/1/kahraman-efe/ucus-bilet-takip-sistemi1" width="400" alt="ucus-bilet-takip-sistemi1" />
-  </a>
-  <a href="https://github.com/kahraman-efe/pythonprojesunum">
-    <img src="https://opengraph.githubassets.com/1/kahraman-efe/pythonprojesunum" width="400" alt="pythonprojesunum" />
-  </a>
-</p>
-
-| Proje | Açıklama | Teknolojiler | Demo |
-|:--|:--|:--|:--:|
-| 🌐 **[projem1](https://github.com/kahraman-efe/projem1)** | Ana sitem: admin panelli kişisel portfolyo | ASP.NET Core MVC · PostgreSQL · Docker | [🌐 Canlı](https://www.kahramanefe.com.tr) |
-| 📸 **[efeninanilari](https://github.com/kahraman-efe/efeninanilari)** | Fotoğraf ve video anılarım için full-stack galeri, RLS ile korunan admin paneli | React · Supabase | [🌐 Canlı](https://efeninanilari.vercel.app) |
-| 🥗 **[pythonprojesunum](https://github.com/kahraman-efe/pythonprojesunum)** | Beslenme & kalori takip uygulaması, hash'lenmiş şifreler, otomatik Windows sürümü | Python · PyQt5 · SQLite | [📥 İndir](https://kahraman-efe.github.io/pythonprojesunum/) |
-| 🚗 **[araba-galerisi](https://github.com/kahraman-efe/araba-galerisi)** | Wikimedia Commons API ile araba fotoğraf galerisi | Python · Flask · Docker · K8s · Terraform · CI/CD | — |
-| ✈️ **[ucus-bilet-takip-sistemi1](https://github.com/kahraman-efe/ucus-bilet-takip-sistemi1)** | Uçuş bilet takip sistemi, şifreli admin girişi ve CSRF koruması | C# · ASP.NET Core · MongoDB | — |
-| 🧠 **[cahilliginle-yuzles](https://github.com/kahraman-efe/cahilliginle-yuzles)** | Kategorili bilgi yarışması mobil uygulaması, rozet ve istatistikler | Flutter · Firebase | — |
-| 🛠️ **[aytaszemin-bakim](https://github.com/kahraman-efe/aytaszemin-bakim)** | Bir mühendislik firmasının web sitesi için bakım, hız ve SEO çalışmaları | WordPress · SEO | [🌐 Site](https://www.aytaszemin.com) |
-| 🃏 **[unity-2d](https://github.com/kahraman-efe/unity-2d)** | 2D Blackjack oyunu | Unity · C# | — |
-| 💣 **[2-kisilik-mayin-tarlasi](https://github.com/kahraman-efe/2-kisilik-mayin-tarlasi-konsol-uyg)** | İki kişilik konsol mayın tarlası | C# | — |
 
 ---
 
